@@ -18,6 +18,12 @@ $site = [
     'hours'       => 'Monday – Saturday · 9:00 AM – 6:30 PM',
     'license'     => 'DHA-Licensed Specialist Plastic & Reconstructive Surgeon · ISAPS · IAAPS · EMA',
     'google_maps' => 'https://www.google.com/maps/search/?api=1&query=Dr.+Shalini+Salim+Quttainah+Specialized+Hospital+Dubai',
+    'socials'     => [
+        'instagram' => 'https://www.instagram.com/drshalinisalimaestheticsurgeon/',
+        'tiktok'    => 'https://www.tiktok.com/@dr.shalini_salim',
+        'youtube'   => 'https://www.youtube.com/channel/UCh8EuuPnwwPVLkL0sYZb5NA',
+        'facebook'  => 'https://www.facebook.com/profile.php?id=61560577274463',
+    ],
 ];
 
 function wa_link(string $custom_text = ''): string {

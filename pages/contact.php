@@ -73,6 +73,12 @@ require __DIR__ . '/../includes/header.php';
         <p style="margin-bottom:0.85rem;"><strong>Telephone:</strong><br><a href="tel:<?= preg_replace('/\s+/', '', $site['phone']) ?>" style="color:var(--forest);font-weight:600;"><?= htmlspecialchars($site['phone']) ?></a></p>
         <p style="margin-bottom:1.25rem;"><strong>Email:</strong><br><a href="mailto:<?= htmlspecialchars($site['email']) ?>" style="color:var(--forest);"><?= htmlspecialchars($site['email']) ?></a></p>
         <a href="<?= htmlspecialchars($site['google_maps']) ?>" target="_blank" rel="noopener" class="btn btn--outline" style="width:100%;">Open in Google Maps &rarr;</a>
+        <div class="social-row" style="margin-top:1.25rem;">
+          <a href="<?= htmlspecialchars($site['socials']['instagram']) ?>" target="_blank" rel="noopener" class="social-pill social-pill--dark">Instagram</a>
+          <a href="<?= htmlspecialchars($site['socials']['tiktok']) ?>" target="_blank" rel="noopener" class="social-pill social-pill--dark">TikTok</a>
+          <a href="<?= htmlspecialchars($site['socials']['youtube']) ?>" target="_blank" rel="noopener" class="social-pill social-pill--dark">YouTube</a>
+          <a href="<?= htmlspecialchars($site['socials']['facebook']) ?>" target="_blank" rel="noopener" class="social-pill social-pill--dark">Facebook</a>
+        </div>
       </div>
     </div>
   </div>

@@ -1286,6 +1286,39 @@ p {
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
 }
 
+.social-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 1.15rem;
+}
+.social-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.48rem 0.9rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(245, 228, 198, 0.25);
+  color: var(--cream);
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  transition: all var(--transition);
+}
+.social-pill:hover {
+  background: var(--cream);
+  color: var(--forest);
+  border-color: var(--cream);
+}
+.social-pill--dark {
+  border-color: var(--border-forest);
+  color: var(--forest);
+}
+.social-pill--dark:hover {
+  background: var(--forest);
+  color: var(--cream);
+  border-color: var(--forest);
+}
+
 /* Footer */
 .site-footer {
   background: var(--forest-deep);
