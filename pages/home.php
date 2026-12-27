@@ -14,7 +14,6 @@ require __DIR__ . '/../includes/header.php';
       <div class="hero__actions">
         <a href="/contact#book" class="btn btn--primary">Book Your Consultation</a>
         <a href="/before-after" class="btn btn--outline">View Before &amp; Afters</a>
-        <a href="<?= htmlspecialchars(wa_link()) ?>" target="_blank" rel="noopener" class="btn btn--whatsapp">WhatsApp Us</a>
       </div>
 
       <div class="hero__trust">
