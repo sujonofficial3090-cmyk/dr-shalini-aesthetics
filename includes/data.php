@@ -17,7 +17,7 @@ $site = [
     'address'     => 'Quttainah Specialized Hospital - Al Wasl Rd - Umm Suqeim 3, Dubai, UAE',
     'hours'       => 'Monday – Saturday · 9:00 AM – 6:30 PM',
     'license'     => 'DHA-Licensed Specialist Plastic & Reconstructive Surgeon · ISAPS · IAAPS · EMA',
-    'google_maps' => 'https://www.google.com/maps/place/Dr.+Shalini+Salim/@25.1402634,55.20113,17z/data=!3m1!4b1!4m12!1m5!8m4!1e1!2s107119088437578103585!3m1!1e1!3m5!1s0x3e5f6b4053e825cd:0xd3d99dcc461b8be6!8m2!3d25.1402586!4d55.2037049',
+    'google_maps' => 'https://www.google.com/maps/search/?api=1&query=Dr.+Shalini+Salim+Quttainah+Specialized+Hospital+Dubai',
 ];
 
 function wa_link(string $custom_text = ''): string {

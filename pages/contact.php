@@ -79,7 +79,7 @@ require __DIR__ . '/../includes/header.php';
 
   <div class="container" style="margin-top:2.5rem;">
     <div style="background:#ffffff;border:1px solid var(--border-warm);border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-soft);">
-      <iframe title="Dr. Shalini Salim Clinic Location Map" src="https://maps.google.com/maps?q=25.1402586,55.2037049&z=16&output=embed" width="100%" height="360" style="border:0;display:block;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <iframe title="Dr. Shalini Salim Clinic Location Map" src="https://maps.google.com/maps?q=Dr.+Shalini+Salim,+Quttainah+Specialized+Hospital,+Al+Wasl+Rd,+Umm+Suqeim+3,+Dubai&t=&z=16&ie=UTF8&iwloc=&output=embed" width="100%" height="360" style="border:0;display:block;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
     </div>
   </div>
 </section>
