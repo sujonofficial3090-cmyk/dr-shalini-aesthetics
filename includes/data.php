@@ -17,6 +17,7 @@ $site = [
     'address'     => 'Quttainah Specialized Hospital - Al Wasl Rd - Umm Suqeim 3, Dubai, UAE',
     'hours'       => 'Monday – Saturday · 9:00 AM – 6:30 PM',
     'license'     => 'DHA-Licensed Specialist Plastic & Reconstructive Surgeon · ISAPS · IAAPS · EMA',
+    'google_maps' => 'https://www.google.com/maps/place/Dr.+Shalini+Salim/@25.1402634,55.20113,17z/data=!3m1!4b1!4m12!1m5!8m4!1e1!2s107119088437578103585!3m1!1e1!3m5!1s0x3e5f6b4053e825cd:0xd3d99dcc461b8be6!8m2!3d25.1402586!4d55.2037049',
 ];
 
 function wa_link(string $custom_text = ''): string {
@@ -211,17 +212,27 @@ $testimonials = [
     [
         'name' => 'Johanna Andersson',
         'time' => '6 months ago',
-        'text' => 'Dr Shalini is an incredible skilled surgeon. Her calm energy makes you feel so safe and seen. Not once was I ever nervous before or after my procedure. Her after-care is great, always respond and available if needed. My results are beyond expectations, and I\'m very happy I chose her as my surgeon.'
+        'text' => 'Dr Shalini is an incredible skilled surgeon. Her calm energy makes you feel so safe and seen. Not once was I ever nervous before or after my procedure. Her after - care is great, always respond and available if needed. My results are beyond expectations, and I\'m very happy I chose her as my surgeon. You\'re definitely in safe hands with her.'
     ],
     [
         'name' => 'Hassa Alali',
         'time' => '6 months ago',
-        'text' => 'Dr Shalini is so supportive and friendly and her surgeries are really good. I did breast augmentation and 360 liposuction—recovery was very smooth and easy, no pain after surgery, very supportive staff and Dr.'
+        'text' => 'Dr Shalini is so supportive and friendly and her surgeries are really good . I did breast augmentation and 360 liposuction recovery was very smooth and easy no pain after surgery very supportive staff and Dr .'
+    ],
+    [
+        'name' => 'youssra karam',
+        'time' => '6 months ago',
+        'text' => 'Dr Shalini is an amazing plastic surgeon I love the results of my procedure so far and feel very satisfied with her incredible work Thank you Doctor'
     ],
     [
         'name' => 'Niran A',
         'time' => '2 years ago',
         'text' => 'An exceptional physician, an exceptional human being, and an exceptional friend. The results of my tummy tuck attest to the excellence of her expertise. Dear, I am grateful for what you\'ve done.'
+    ],
+    [
+        'name' => 'Majd',
+        'time' => '2 years ago',
+        'text' => 'I would like to express my deepest gratitude for the outstanding professional service provided by Dr. Shalini, utilization of top-notch materials, and exceptional care that you provided during my recent medical treatment. Dr. Shalini\'s expertise in plastic surgeon field is nothing short of remarkable.'
     ],
     [
         'name' => 'Komal Raja',
