@@ -1156,10 +1156,10 @@ p {
 .journal-list {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: 1.25rem;
+  gap: 1rem;
 }
 .journal-list-item {
+  flex: 1;
   display: grid;
   grid-template-columns: 120px 1fr;
   gap: 1.25rem;
