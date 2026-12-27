@@ -1,0 +1,238 @@
+<?php
+$page_title = 'Dr. Shalini Salim | Female Plastic & Reconstructive Surgeon in Dubai';
+require __DIR__ . '/../includes/header.php';
+?>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Hello! This is Dr. Shalini · Dubai</span>
+      <h1 class="hero__title">Natural, Refined <em>Aesthetic Surgery</em> in Dubai.</h1>
+      <p class="lead">
+        Gold-medalist Plastic &amp; Reconstructive Surgeon Dr. Shalini Salim combines international surgical precision with personalized, compassionate care—helping you achieve balanced, confident results at Quttainah Specialized Hospital.
+      </p>
+      <div class="hero__actions">
+        <a href="/contact#book" class="btn btn--primary">Book Your Consultation</a>
+        <a href="/before-after" class="btn btn--outline">View Before &amp; Afters</a>
+        <a href="<?= htmlspecialchars(wa_link()) ?>" target="_blank" rel="noopener" class="btn btn--whatsapp">WhatsApp Us</a>
+      </div>
+
+      <div class="hero__trust">
+        <div class="hero__trust-item">
+          <strong>Gold Medalist</strong>
+          <span>Stanley Medical College</span>
+        </div>
+        <div class="hero__trust-item">
+          <strong>All-Female</strong>
+          <span>Care &amp; Privacy Focus</span>
+        </div>
+        <div class="hero__trust-item">
+          <strong>ISAPS · IAAPS</strong>
+          <span>DHA-Licensed Specialist</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__media">
+      <div class="hero__frame">
+        <img src="/assets/real/Homepage-Hero-v2.png" alt="Dr. Shalini Salim, Female Plastic & Reconstructive Surgeon in Dubai" width="720" height="960" style="object-position:top center;">
+      </div>
+      <div class="hero__badge-card">
+        <span>Quttainah Specialized Hospital</span>
+        <strong>Al Wasl Rd · Umm Suqeim 3, Dubai</strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="pillar-strip">
+  <div class="container pillar-grid">
+    <div class="pillar-item">
+      <strong>All-Female Care</strong>
+      <span>Female surgeon, anesthesiologist &amp; recovery nurses</span>
+    </div>
+    <div class="pillar-item">
+      <strong>Natural Harmony</strong>
+      <span>Preservation-first facial &amp; body proportions</span>
+    </div>
+    <div class="pillar-item">
+      <strong>Private Villa Suite</strong>
+      <span>Discreet entrance &amp; calm recovery lounges</span>
+    </div>
+    <div class="pillar-item">
+      <strong>Direct Concierge</strong>
+      <span>Seamless WhatsApp &amp; fly-in patient support</span>
+    </div>
+  </div>
+</div>
+
+<!-- Philosophy & Sanctuary -->
+<section class="section">
+  <div class="container grid grid-2" style="align-items:center;">
+    <div style="border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-card);border:1px solid var(--border-warm);">
+      <img src="/assets/real/About-Us.png" alt="Dr. Shalini Salim in her Dubai aesthetic clinic" loading="lazy" width="753" height="1024" style="width:100%;max-height:560px;object-fit:cover;object-position:top center;">
+    </div>
+    <div>
+      <span class="eyebrow">Meet Dr. Shalini Salim</span>
+      <h2>Meticulous surgical technique, natural-looking outcomes, and warm, patient-first care.</h2>
+      <p>
+        Dr. Shalini Salim is a DHA-licensed Specialist Plastic &amp; Reconstructive Surgeon. She earned her specialty training at the prestigious Stanley Medical College—globally recognized for reconstructive and hand surgery—where she was awarded the University Gold Medal for ranking first in her cohort.
+      </p>
+      <p>
+        An active member of ISAPS, IAAPS, and EMA, Dr. Shalini consults at Quttainah Specialized Hospital on Al Wasl Road, creating bespoke surgical and non-surgical treatment plans tailored to each patient’s unique anatomy and goals.
+      </p>
+      <a href="/about" class="btn btn--outline" style="margin-top:0.5rem;">About The Doctor &amp; Team</a>
+    </div>
+  </div>
+</section>
+
+<!-- Core Procedures (Powered by 1 Reusable Procedure Template) -->
+<section class="section section--cream">
+  <div class="container">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1.5rem;margin-bottom:3rem;">
+      <div style="max-width:600px;">
+        <span class="eyebrow">Signature Procedures</span>
+        <h2 style="margin-bottom:0.4rem;">Tailored surgical &amp; restorative artistry.</h2>
+        <p style="margin:0;">Every procedure is planned around your unique anatomy, recovery timeline, and natural proportions.</p>
+      </div>
+      <a href="/procedures" class="btn btn--outline">Explore All Procedures</a>
+    </div>
+
+    <div class="grid grid-3">
+      <?php foreach ($procedures as $p): ?>
+        <article class="card">
+          <div class="card__media">
+            <img src="<?= htmlspecialchars($p['image']) ?>" alt="<?= htmlspecialchars($p['title']) ?>" loading="lazy">
+          </div>
+          <div class="card__body">
+            <span class="card__meta"><?= htmlspecialchars($p['category']) ?></span>
+            <h3 style="font-size:1.55rem;margin-bottom:0.65rem;">
+              <a href="/procedure/<?= htmlspecialchars($p['slug']) ?>"><?= htmlspecialchars($p['title']) ?></a>
+            </h3>
+            <p style="font-size:0.94rem;"><?= htmlspecialchars($p['subtitle']) ?></p>
+            <div class="card__footer">
+              <span>Downtime: <?= htmlspecialchars($p['downtime']) ?></span>
+              <a href="/procedure/<?= htmlspecialchars($p['slug']) ?>">Explore &rarr;</a>
+            </div>
+          </div>
+        </article>
+      <?php endforeach; ?>
+    </div>
+  </div>
+</section>
+
+<!-- All-Female Team Spotlight -->
+<section class="section">
+  <div class="container grid grid-2" style="align-items:center;">
+    <div>
+      <span class="eyebrow">All-Female Care Team</span>
+      <h2>Every hand that cares for you is female.</h2>
+      <p>
+        Our commitment to privacy extends into the operating theatre itself. Dr. Shalini operates alongside a dedicated female consultant anesthesiologist, female scrub nurses, and female post-operative recovery specialists.
+      </p>
+      <ul style="padding-left:1.2rem;color:var(--ink-muted);margin-bottom:1.75rem;">
+        <li style="margin-bottom:0.5rem;">Private female-only imaging &amp; pre-op markings</li>
+        <li style="margin-bottom:0.5rem;">Opioid-sparing, gentle female anesthesia protocols</li>
+        <li>Dedicated Arabic, English &amp; Hindi patient concierges</li>
+      </ul>
+      <a href="/about" class="btn btn--primary">Explore Our Care Team</a>
+    </div>
+    <div style="border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-card);border:1px solid var(--border-warm);">
+      <img src="/assets/images/female-care-team.jpg" alt="All-female surgical and care team at Dr. Shalini Aesthetics" loading="lazy" width="1200" height="675">
+    </div>
+  </div>
+</section>
+
+<!-- Before & After Preview -->
+<section class="section section--beige">
+  <div class="container">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1.5rem;margin-bottom:2.5rem;">
+      <div style="max-width:600px;">
+        <span class="eyebrow">Clinical Results</span>
+        <h2 style="margin-bottom:0.4rem;">Before &amp; After Transformations</h2>
+        <p style="margin:0;">Slide across each case to compare clinical outcomes. Full high-resolution private portfolios are also available during in-clinic consultations.</p>
+      </div>
+      <a href="/before-after" class="btn btn--primary">Filter All Cases</a>
+    </div>
+
+    <div class="grid grid-3">
+      <?php foreach (array_slice($gallery_cases, 0, 3) as $case): ?>
+        <div class="ba-card">
+          <div class="ba-slider" data-ba-slider>
+            <span class="ba-label ba-label--before">Before</span>
+            <span class="ba-label ba-label--after">After</span>
+            <div class="ba-layer ba-layer--before">
+              <img src="<?= htmlspecialchars($case['before_img']) ?>" alt="Before <?= htmlspecialchars($case['procedure']) ?>" loading="lazy">
+            </div>
+            <div class="ba-layer ba-layer--after">
+              <img src="<?= htmlspecialchars($case['after_img']) ?>" alt="After <?= htmlspecialchars($case['procedure']) ?>" loading="lazy">
+            </div>
+            <div class="ba-handle"></div>
+            <input type="range" class="ba-range" min="0" max="100" value="50" aria-label="Compare before and after for <?= htmlspecialchars($case['procedure']) ?>">
+          </div>
+          <div style="padding:1.4rem;">
+            <span class="card__meta"><?= htmlspecialchars($case['category']) ?></span>
+            <h3 style="font-size:1.3rem;margin-bottom:0.35rem;"><?= htmlspecialchars($case['procedure']) ?></h3>
+            <p style="font-size:0.84rem;margin-bottom:0.75rem;"><?= htmlspecialchars($case['patient']) ?></p>
+            <a href="/procedure/<?= htmlspecialchars($case['slug']) ?>" style="font-size:0.82rem;font-weight:600;color:var(--forest);">View Procedure Details &rarr;</a>
+          </div>
+        </div>
+      <?php endforeach; ?>
+    </div>
+  </div>
+</section>
+
+<!-- Real Patient Testimonials -->
+<section class="section">
+  <div class="container">
+    <div style="max-width:620px;margin-bottom:2.5rem;">
+      <span class="eyebrow">Outcome &amp; Reviews</span>
+      <h2>Trusted by patients across Dubai &amp; beyond.</h2>
+    </div>
+    <div class="grid grid-2">
+      <?php foreach ($testimonials as $t): ?>
+        <article class="card">
+          <div class="card__body">
+            <span class="card__meta">Verified Patient Review · <?= htmlspecialchars($t['time']) ?></span>
+            <p style="font-size:0.98rem;color:var(--ink);font-style:italic;">“<?= htmlspecialchars($t['text']) ?>”</p>
+            <div class="card__footer">
+              <strong><?= htmlspecialchars($t['name']) ?></strong>
+              <span>5.0 ★★★★★</span>
+            </div>
+          </div>
+        </article>
+      <?php endforeach; ?>
+    </div>
+  </div>
+</section>
+
+<!-- Editorial Journal Preview (17 migrated posts) -->
+<section class="section">
+  <div class="container">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1.5rem;margin-bottom:2.5rem;">
+      <div>
+        <span class="eyebrow">The Editorial Journal</span>
+        <h2 style="margin-bottom:0.35rem;">Guidance, preparation &amp; recovery insights.</h2>
+        <p style="margin:0;">17 evidence-based articles authored by Dr. Shalini Salim to help you make informed, unhurried decisions.</p>
+      </div>
+      <a href="/journal" class="btn btn--outline">Read All 17 Articles</a>
+    </div>
+
+    <div class="grid grid-3">
+      <?php foreach (array_slice($blog_posts, 0, 3) as $post): ?>
+        <article class="card">
+          <div class="card__body">
+            <span class="card__meta"><?= htmlspecialchars($post['cat']) ?> · <?= htmlspecialchars($post['read']) ?></span>
+            <h3 style="font-size:1.4rem;margin-bottom:0.75rem;"><?= htmlspecialchars($post['title']) ?></h3>
+            <div class="card__footer">
+              <span><?= htmlspecialchars($post['date']) ?></span>
+              <a href="/journal">Read Article &rarr;</a>
+            </div>
+          </div>
+        </article>
+      <?php endforeach; ?>
+    </div>
+  </div>
+</section>
+
+<?php require __DIR__ . '/../includes/footer.php'; ?>
