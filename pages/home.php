@@ -213,31 +213,53 @@ require __DIR__ . '/../includes/header.php';
   </div>
 </section>
 
-<!-- Editorial Journal Preview (17 migrated posts) -->
-<section class="section">
+<!-- Luxury Editorial Journal Spread (17 migrated posts) -->
+<section class="section section--cream">
   <div class="container">
-    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1.5rem;margin-bottom:2.5rem;">
-      <div>
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1.5rem;margin-bottom:2.75rem;">
+      <div style="max-width:600px;">
         <span class="eyebrow">The Editorial Journal</span>
-        <h2 style="margin-bottom:0.35rem;">Guidance, preparation &amp; recovery insights.</h2>
-        <p style="margin:0;">17 evidence-based articles authored by Dr. Shalini Salim to help you make informed, unhurried decisions.</p>
+        <h2 style="margin-bottom:0.35rem;">Thoughtful surgical guidance, written for you.</h2>
+        <p style="margin:0;">17 evidence-based articles by Dr. Shalini Salim covering preparation, scarring, longevity, and calm recovery.</p>
       </div>
-      <a href="/journal" class="btn btn--outline">Read All 17 Articles</a>
+      <a href="/journal" class="btn btn--outline">Explore All 17 Articles &rarr;</a>
     </div>
 
-    <div class="grid grid-3">
-      <?php foreach (array_slice($blog_posts, 0, 3) as $post): ?>
-        <article class="card">
-          <div class="card__body">
-            <span class="card__meta"><?= htmlspecialchars($post['cat']) ?> · <?= htmlspecialchars($post['read']) ?></span>
-            <h3 style="font-size:1.4rem;margin-bottom:0.75rem;"><?= htmlspecialchars($post['title']) ?></h3>
-            <div class="card__footer">
-              <span><?= htmlspecialchars($post['date']) ?></span>
-              <a href="/journal">Read Article &rarr;</a>
-            </div>
+    <?php $lead_post = $blog_posts[0]; $side_posts = array_slice($blog_posts, 1, 3); ?>
+    <div class="journal-spread">
+      <article class="journal-featured">
+        <div class="journal-featured__img">
+          <img src="<?= htmlspecialchars($lead_post['image']) ?>" alt="<?= htmlspecialchars($lead_post['title']) ?>" loading="lazy">
+        </div>
+        <div class="journal-featured__body">
+          <span class="card__meta"><?= htmlspecialchars($lead_post['cat']) ?> · <?= htmlspecialchars($lead_post['read']) ?></span>
+          <h3 style="font-size:1.85rem;margin-bottom:0.75rem;">
+            <a href="/journal"><?= htmlspecialchars($lead_post['title']) ?></a>
+          </h3>
+          <p style="font-size:0.96rem;margin-bottom:1.5rem;"><?= htmlspecialchars($lead_post['excerpt']) ?></p>
+          <div class="card__footer">
+            <span>By Dr. Shalini Salim · <?= htmlspecialchars($lead_post['date']) ?></span>
+            <a href="/journal">Read Editorial &rarr;</a>
           </div>
-        </article>
-      <?php endforeach; ?>
+        </div>
+      </article>
+
+      <div class="journal-list">
+        <?php foreach ($side_posts as $post): ?>
+          <article class="journal-list-item">
+            <div class="journal-list-item__thumb">
+              <img src="<?= htmlspecialchars($post['image']) ?>" alt="<?= htmlspecialchars($post['title']) ?>" loading="lazy">
+            </div>
+            <div>
+              <span class="card__meta" style="margin-bottom:0.3rem;display:block;"><?= htmlspecialchars($post['cat']) ?> · <?= htmlspecialchars($post['read']) ?></span>
+              <h3 style="font-size:1.22rem;line-height:1.22;margin-bottom:0.4rem;">
+                <a href="/journal"><?= htmlspecialchars($post['title']) ?></a>
+              </h3>
+              <span style="font-size:0.8rem;color:var(--ink-muted);"><?= htmlspecialchars($post['date']) ?> · <a href="/journal" style="color:var(--forest);font-weight:600;">Read &rarr;</a></span>
+            </div>
+          </article>
+        <?php endforeach; ?>
+      </div>
     </div>
   </div>
 </section>

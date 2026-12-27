@@ -28,13 +28,16 @@ $post_cats = ['All', 'Patient Guide', 'Recovery', 'Body Contouring', 'Breast Sur
     <div class="grid grid-3">
       <?php foreach ($blog_posts as $i => $post): ?>
         <article class="card" data-filter-cat="<?= htmlspecialchars($post['cat']) ?>">
+          <div class="card__media">
+            <img src="<?= htmlspecialchars($post['image']) ?>" alt="<?= htmlspecialchars($post['title']) ?>" loading="lazy">
+          </div>
           <div class="card__body">
             <span class="card__meta"><?= htmlspecialchars($post['cat']) ?> · <?= htmlspecialchars($post['read']) ?></span>
-            <h2 style="font-size:1.4rem;margin-bottom:0.85rem;"><?= htmlspecialchars($post['title']) ?></h2>
+            <h2 style="font-size:1.38rem;margin-bottom:0.75rem;"><?= htmlspecialchars($post['title']) ?></h2>
             <p style="font-size:0.9rem;"><?= htmlspecialchars($post['excerpt']) ?></p>
             <div class="card__footer">
-              <span><?= htmlspecialchars($post['date']) ?> · Post #<?= $i + 1 ?></span>
-              <a href="/contact#book">Ask Dr. Shalini &rarr;</a>
+              <span>Dr. Shalini Salim · <?= htmlspecialchars($post['date']) ?></span>
+              <a href="/contact#book">Consult &rarr;</a>
             </div>
           </div>
         </article>
