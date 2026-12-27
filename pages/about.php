@@ -66,8 +66,8 @@ require __DIR__ . '/../includes/header.php';
     <div class="grid grid-2">
       <?php foreach ($team as $idx => $member): ?>
         <article class="card">
-          <div class="card__media card__media--portrait" style="aspect-ratio:<?= $idx === 0 ? '4/4' : '16/10' ?>;max-height:420px;">
-            <img src="<?= htmlspecialchars($member['image']) ?>" alt="<?= htmlspecialchars($member['name']) ?>" loading="lazy" style="object-position:top center;">
+          <div class="card__media card__media--portrait" style="aspect-ratio:16/10;background:<?= $idx === 0 ? 'var(--forest)' : 'var(--cream)' ?>;">
+            <img src="<?= htmlspecialchars($member['image']) ?>" alt="<?= htmlspecialchars($member['name']) ?>" loading="lazy" style="object-fit:<?= $idx === 0 ? 'contain' : 'cover' ?>;object-position:<?= $idx === 0 ? 'bottom center' : 'top center' ?>;">
           </div>
           <div class="card__body">
             <span class="card__meta"><?= htmlspecialchars($member['role']) ?></span>
