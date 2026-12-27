@@ -102,10 +102,19 @@
           <span style="font-size:0.86rem;color:var(--ink-muted);">Exclusively female clinical &amp; nursing team</span>
         </div>
       </div>
-      <div style="display:flex;gap:1.25rem;align-items:center;margin-top:1.75rem;flex-wrap:wrap;">
-        <img src="/assets/real/Iaaps.jpg" alt="IAAPS Accreditation" style="height:54px;width:auto;border-radius:4px;border:1px solid var(--border-forest);">
-        <img src="/assets/real/EMA.jpg" alt="Emirates Medical Association" style="height:54px;width:auto;border-radius:4px;border:1px solid var(--border-forest);">
-        <img src="/assets/real/MemberCertificate27954.jpg" alt="Board Membership Certificate" style="height:54px;width:auto;border-radius:4px;border:1px solid var(--border-forest);">
+      <div class="cert-strip">
+        <button type="button" class="cert-thumb" data-cert-zoom="/assets/real/Iaaps.jpg" data-cert-title="IAAPS — Indian Association of Aesthetic Plastic Surgeons">
+          <img src="/assets/real/Iaaps.jpg" alt="IAAPS Accreditation">
+          <span class="cert-hint">Click to Zoom</span>
+        </button>
+        <button type="button" class="cert-thumb" data-cert-zoom="/assets/real/EMA.jpg" data-cert-title="EMA — Emirates Medical Association">
+          <img src="/assets/real/EMA.jpg" alt="Emirates Medical Association">
+          <span class="cert-hint">Click to Zoom</span>
+        </button>
+        <button type="button" class="cert-thumb" data-cert-zoom="/assets/real/MemberCertificate27954.jpg" data-cert-title="ISAPS — International Society of Aesthetic Plastic Surgery">
+          <img src="/assets/real/MemberCertificate27954.jpg" alt="ISAPS Board Membership Certificate">
+          <span class="cert-hint">Click to Zoom</span>
+        </button>
       </div>
     </div>
   </div>
@@ -121,8 +130,8 @@
 
     <div class="grid grid-2">
               <article class="card">
-          <div class="card__media" style="aspect-ratio:16/10;">
-            <img src="/assets/real/About-Us.png" alt="Dr. Shalini Salim" loading="lazy">
+          <div class="card__media card__media--portrait" style="aspect-ratio:4/4;max-height:420px;">
+            <img src="/assets/real/About-Us.png" alt="Dr. Shalini Salim" loading="lazy" style="object-position:top center;">
           </div>
           <div class="card__body">
             <span class="card__meta">MBBS, MS, M.Ch. (Plastic &amp; Reconstructive Surgery)</span>
@@ -132,8 +141,8 @@
           </div>
         </article>
               <article class="card">
-          <div class="card__media" style="aspect-ratio:16/10;">
-            <img src="/assets/images/female-care-team.jpg" alt="Dedicated Female Anesthesia &amp; OR Team" loading="lazy">
+          <div class="card__media card__media--portrait" style="aspect-ratio:16/10;max-height:420px;">
+            <img src="/assets/images/female-care-team.jpg" alt="Dedicated Female Anesthesia &amp; OR Team" loading="lazy" style="object-position:top center;">
           </div>
           <div class="card__body">
             <span class="card__meta">All-Female Surgical &amp; Perioperative Support</span>
@@ -143,8 +152,8 @@
           </div>
         </article>
               <article class="card">
-          <div class="card__media" style="aspect-ratio:16/10;">
-            <img src="/assets/images/editorial-ritual.jpg" alt="Post-Operative Nursing &amp; Recovery Care" loading="lazy">
+          <div class="card__media card__media--portrait" style="aspect-ratio:16/10;max-height:420px;">
+            <img src="/assets/images/editorial-ritual.jpg" alt="Post-Operative Nursing &amp; Recovery Care" loading="lazy" style="object-position:top center;">
           </div>
           <div class="card__body">
             <span class="card__meta">Guided Healing &amp; Scar Management</span>
@@ -154,8 +163,8 @@
           </div>
         </article>
               <article class="card">
-          <div class="card__media" style="aspect-ratio:16/10;">
-            <img src="/assets/images/hero-sanctuary.jpg" alt="Patient Concierge &amp; Consultation Desk" loading="lazy">
+          <div class="card__media card__media--portrait" style="aspect-ratio:16/10;max-height:420px;">
+            <img src="/assets/images/hero-sanctuary.jpg" alt="Patient Concierge &amp; Consultation Desk" loading="lazy" style="object-position:top center;">
           </div>
           <div class="card__body">
             <span class="card__meta">Private Scheduling &amp; Hospital Coordination</span>
@@ -167,6 +176,14 @@
           </div>
   </div>
 </section>
+
+<div class="lightbox" data-lightbox aria-hidden="true" role="dialog" aria-label="Certificate Preview">
+  <div class="lightbox__dialog">
+    <button type="button" class="lightbox__close" data-lightbox-close aria-label="Close certificate preview">&times;</button>
+    <img src="" alt="" class="lightbox__img" data-lightbox-img>
+    <p class="lightbox__caption" data-lightbox-caption></p>
+  </div>
+</div>
 
   <section class="section section--forest" style="padding:4.5rem 0;">
     <div class="container" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:2rem;">

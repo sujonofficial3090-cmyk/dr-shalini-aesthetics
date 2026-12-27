@@ -49,11 +49,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       filterItems.forEach((item) => {
         const cat = item.getAttribute('data-filter-cat');
-        if (target === 'all' || cat === target) {
-          item.style.display = '';
-        } else {
-          item.style.display = 'none';
-        }
+        item.style.display = (target === 'all' || cat === target) ? '' : 'none';
       });
     });
   });
@@ -84,6 +80,36 @@ document.addEventListener('DOMContentLoaded', () => {
         successBox.classList.add('visible');
       }
       consultForm.reset();
+    });
+  }
+
+  // 6. Certificate Zoom Lightbox
+  const lightbox = document.querySelector('[data-lightbox]');
+  const lbImg = document.querySelector('[data-lightbox-img]');
+  const lbCaption = document.querySelector('[data-lightbox-caption]');
+  const lbClose = document.querySelector('[data-lightbox-close]');
+
+  if (lightbox && lbImg) {
+    document.querySelectorAll('[data-cert-zoom]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        lbImg.src = btn.getAttribute('data-cert-zoom');
+        lbImg.alt = btn.getAttribute('data-cert-title') || 'Certificate';
+        if (lbCaption) lbCaption.textContent = btn.getAttribute('data-cert-title') || '';
+        lightbox.classList.add('open');
+        lightbox.setAttribute('aria-hidden', 'false');
+      });
+    });
+
+    const closeLb = () => {
+      lightbox.classList.remove('open');
+      lightbox.setAttribute('aria-hidden', 'true');
+    };
+    if (lbClose) lbClose.addEventListener('click', closeLb);
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLb();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLb();
     });
   }
 });

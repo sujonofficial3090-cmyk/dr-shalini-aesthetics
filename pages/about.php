@@ -37,10 +37,19 @@ require __DIR__ . '/../includes/header.php';
           <span style="font-size:0.86rem;color:var(--ink-muted);">Exclusively female clinical &amp; nursing team</span>
         </div>
       </div>
-      <div style="display:flex;gap:1.25rem;align-items:center;margin-top:1.75rem;flex-wrap:wrap;">
-        <img src="/assets/real/Iaaps.jpg" alt="IAAPS Accreditation" style="height:54px;width:auto;border-radius:4px;border:1px solid var(--border-forest);">
-        <img src="/assets/real/EMA.jpg" alt="Emirates Medical Association" style="height:54px;width:auto;border-radius:4px;border:1px solid var(--border-forest);">
-        <img src="/assets/real/MemberCertificate27954.jpg" alt="Board Membership Certificate" style="height:54px;width:auto;border-radius:4px;border:1px solid var(--border-forest);">
+      <div class="cert-strip">
+        <button type="button" class="cert-thumb" data-cert-zoom="/assets/real/Iaaps.jpg" data-cert-title="IAAPS — Indian Association of Aesthetic Plastic Surgeons">
+          <img src="/assets/real/Iaaps.jpg" alt="IAAPS Accreditation">
+          <span class="cert-hint">Click to Zoom</span>
+        </button>
+        <button type="button" class="cert-thumb" data-cert-zoom="/assets/real/EMA.jpg" data-cert-title="EMA — Emirates Medical Association">
+          <img src="/assets/real/EMA.jpg" alt="Emirates Medical Association">
+          <span class="cert-hint">Click to Zoom</span>
+        </button>
+        <button type="button" class="cert-thumb" data-cert-zoom="/assets/real/MemberCertificate27954.jpg" data-cert-title="ISAPS — International Society of Aesthetic Plastic Surgery">
+          <img src="/assets/real/MemberCertificate27954.jpg" alt="ISAPS Board Membership Certificate">
+          <span class="cert-hint">Click to Zoom</span>
+        </button>
       </div>
     </div>
   </div>
@@ -55,10 +64,10 @@ require __DIR__ . '/../includes/header.php';
     </div>
 
     <div class="grid grid-2">
-      <?php foreach ($team as $member): ?>
+      <?php foreach ($team as $idx => $member): ?>
         <article class="card">
-          <div class="card__media" style="aspect-ratio:16/10;">
-            <img src="<?= htmlspecialchars($member['image']) ?>" alt="<?= htmlspecialchars($member['name']) ?>" loading="lazy">
+          <div class="card__media card__media--portrait" style="aspect-ratio:<?= $idx === 0 ? '4/4' : '16/10' ?>;max-height:420px;">
+            <img src="<?= htmlspecialchars($member['image']) ?>" alt="<?= htmlspecialchars($member['name']) ?>" loading="lazy" style="object-position:top center;">
           </div>
           <div class="card__body">
             <span class="card__meta"><?= htmlspecialchars($member['role']) ?></span>
@@ -71,5 +80,13 @@ require __DIR__ . '/../includes/header.php';
     </div>
   </div>
 </section>
+
+<div class="lightbox" data-lightbox aria-hidden="true" role="dialog" aria-label="Certificate Preview">
+  <div class="lightbox__dialog">
+    <button type="button" class="lightbox__close" data-lightbox-close aria-label="Close certificate preview">&times;</button>
+    <img src="" alt="" class="lightbox__img" data-lightbox-img>
+    <p class="lightbox__caption" data-lightbox-caption></p>
+  </div>
+</div>
 
 <?php require __DIR__ . '/../includes/footer.php'; ?>
