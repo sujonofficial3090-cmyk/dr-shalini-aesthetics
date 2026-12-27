@@ -72,11 +72,14 @@ require __DIR__ . '/../includes/header.php';
         <p style="margin-bottom:0.85rem;"><strong>Hours:</strong><br><?= htmlspecialchars($site['hours']) ?></p>
         <p style="margin-bottom:0.85rem;"><strong>Telephone:</strong><br><a href="tel:<?= preg_replace('/\s+/', '', $site['phone']) ?>" style="color:var(--forest);font-weight:600;"><?= htmlspecialchars($site['phone']) ?></a></p>
         <p style="margin-bottom:1.25rem;"><strong>Email:</strong><br><a href="mailto:<?= htmlspecialchars($site['email']) ?>" style="color:var(--forest);"><?= htmlspecialchars($site['email']) ?></a></p>
-        <a href="<?= htmlspecialchars($site['google_maps']) ?>" target="_blank" rel="noopener" class="btn btn--outline" style="width:100%;margin-bottom:1.25rem;">Open in Google Maps &rarr;</a>
-        <div style="border-radius:var(--radius-md);overflow:hidden;border:1px solid var(--border-forest);">
-          <iframe title="Dr. Shalini Salim Clinic Location Map" src="https://maps.google.com/maps?q=25.1402586,55.2037049&z=16&output=embed" width="100%" height="230" style="border:0;display:block;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-        </div>
+        <a href="<?= htmlspecialchars($site['google_maps']) ?>" target="_blank" rel="noopener" class="btn btn--outline" style="width:100%;">Open in Google Maps &rarr;</a>
       </div>
+    </div>
+  </div>
+
+  <div class="container" style="margin-top:2.5rem;">
+    <div style="background:#ffffff;border:1px solid var(--border-warm);border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-soft);">
+      <iframe title="Dr. Shalini Salim Clinic Location Map" src="https://maps.google.com/maps?q=25.1402586,55.2037049&z=16&output=embed" width="100%" height="360" style="border:0;display:block;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
     </div>
   </div>
 </section>
